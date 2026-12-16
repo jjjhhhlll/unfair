@@ -32,7 +32,7 @@ e1m9:
 
 
 monsters: 
-	../uzdoom -iwad doom2.wad -file $(PWD)  +map e1m3 -skill 4 $(EXTRA)
+	../uzdoom -iwad doom2.wad -file $(PWD)  +map e1m4 -skill 4 $(EXTRA)
 
 secret: 
 	../uzdoom -iwad doom2.wad -file $(PWD)  +map e1m9 -skill 4 $(EXTRA)
