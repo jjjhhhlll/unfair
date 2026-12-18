@@ -53,6 +53,8 @@ class LavaStepHandler : EventHandler {
             newState = 1;
         } else if (flatName == "FWATER1") {
             newState = 3;
+        } else if (flatName == "SLIME07") {
+            newState = 4;
         } else {
             newState = 2;
         }
@@ -65,6 +67,10 @@ class LavaStepHandler : EventHandler {
             } else if (newState == 3) {
                 // entered cold water
                 tempGoal = 4100.0;
+
+            } else if (newState == 4) {
+                // entered slime
+                tempGoal = 5500.0;
 
             } else {
                 // exited lava
